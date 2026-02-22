@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    background:black;
+    height:100vh;
+   
+    color:white;
+    font-family:Arial;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    gap: 50px;
+}
+
+
+.counter-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    gap:25px;
+}
+.btn-counter{
+    width:60px;
+    height:60px;
+    border:2px solid white;
+    border-radius:50%;
+    background:transparent;
+    color:white;
+    font-size:30px;
+    cursor:pointer;
+}
+
+.number{
+    font-size:200px;
+    font-weight:bold;
+}
